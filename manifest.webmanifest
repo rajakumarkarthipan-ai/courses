@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Courses d'El Karthel",
+  "short_name": "Courses d'El Karthel",
+  "lang": "fr",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffc4dc",
+  "theme_color": "#ffb04d",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone-pleine-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
