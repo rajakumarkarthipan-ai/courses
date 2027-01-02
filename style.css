@@ -5,3 +5,4 @@ img{border-radius:56px}h1{margin:6px 0 4px;font-size:30px;line-height:1.15;lette
 a,button{width:100%;min-height:54px;display:grid;place-items:center;border:0;border-radius:99px;font:600 17px system-ui,sans-serif;text-decoration:none;cursor:pointer}
 button{background:#17171a;color:#fff}a{background:#fff;color:#17171a}p{margin:4px 0 0}
 :focus-visible{outline:3px solid #17171a;outline-offset:3px}
+.petit{border-radius:28px}#detail{white-space:pre-line;overflow-wrap:anywhere}
