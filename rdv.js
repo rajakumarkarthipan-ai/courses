@@ -32,7 +32,7 @@ function rendezVous() {
   if (!/^\d{4}-\d\d-\d\d$/.test(r.date) || !/^([01]\d|2[0-3]):[0-5]\d$/.test(r.heure) || isNaN(Date.parse(r.date))) return;
   const fichier = new File([calendrier(r)], 'courses.ics', { type: 'text/calendar' });
   $('titre').textContent = r.titre;
-  $('detail').textContent = new Date(r.date + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' à ' + r.heure.replace(':', 'h');
+  $('detail').textContent = new Date(r.date + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' à ' + r.heure.replace(/^0/, '').replace(':', 'h').replace(/h00$/, 'h');
   const a = $('un'); a.href = URL.createObjectURL(fichier); a.download = 'courses.ics'; a.textContent = 'Ajouter à mon agenda'; a.hidden = false;
   a.addEventListener('click', () => { $('aide').textContent = "Touche ensuite « Ajouter » dans la fenêtre du calendrier. Si l'iPhone propose de télécharger, accepte puis ouvre « courses.ics »."; });
   if (navigator.canShare?.({ files: [fichier] })) {
